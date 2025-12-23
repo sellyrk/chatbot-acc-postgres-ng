@@ -1,0 +1,186 @@
+user_input,predicted_intent,corrected_intent
+lihat rincian pengeluaran listrik bulan september 2025,show_detail,show_detail
+tampilkan rincian pengeluaran listrik bulan september 2025?,show_detail,show_detail
+tampilkan rincian aset saya tahun ini,show_detail,show_detail
+itu pendapatan, bukan aset, tampilkan rincian aset tahun 2025,show_detail,show_detail
+tampilkan pendapatan saya tahun ini,show_detail,query_total
+tampilkan pengeluaran listrik september 2025?,show_detail,show_detail
+catat, bayar gaji karyawan 9 juta 11 oktober 2025,catat,catat
+Total pengeluaran listrik bulan September tahun 2025, show_detail,catat
+tampilkan rincian aset saya tahun ini, show_detail,show_detail
+Total pengeluaran listrik bulan September tahun 2025, show_detail,show_detail
+lihat rincian pengeluaran listrik september 2025?, show_detail,show_detail
+"catat, tambahan kas toko 1 juta 14 oktober 2025", show_detail,catat
+tampilkan pengeluaran listrik september 2025,show_detail,show_detail
+tampilkan rincian pengeluaran tagihan listrik juli 2025,show_detail,show_detail
+tampilkan pengeluaran tagihan listrik juli 2025,show_detail,show_detail
+tampilkan rincian pengeluaran listrik september 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan 10 tahun 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan oktober tahun 2025,show_detail,show_detail
+lihat rincian pengeluaran naik taksi bulan september 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan september 2025,show_detail,show_detail
+lihat rincian aset bulan september 2025,show_detail,show_detail
+lihat rincian aset bulan september tahun 2025,show_detail,show_detail
+lihat rincian beban gaji juli 2025,show_detail,show_detail
+berikan saya daftar rincian beban gaji bulan juli tahun 2025,show_detail,show_detail
+"maksud saya, tampilkan rincian beban gaji bulan juli 2025",show_detail,show_detail
+berapa total beban saya tahun ini,show_detail,show_detail
+tampilkan pengeluaran untuk makan siang tim tahun ini,show_detail,show_detail
+"catat, utang gaji bulan lalu 6 juta 21 oktober 2025",show_detail,catat
+lihat rincian penjualan produk bulan ii,show_detail,show_detail
+lihat penjualan produk bulan oktober 2025,show_detail,show_detail
+lihat rincian pengeluaran bayar listrik bulan september 2025,show_detail,show_detail
+berapa total pengeluaran ngopi bareng klien bulan oktober 2025,query,query
+berapa total pendapatan dari penjualan produk bulan oktober 2025,query,query
+berapa total pengeluaran beli makan siang tim bulan juli 2025,show_detail,show_detail
+lihat rincian aset saya bulan oktober 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik tahun ini,show_detail,show_detail
+lihat rincian pendapatan deposito tahun ini,query_total,query_total
+"catat, pembayaran utang ke supplier 1 juta 24 oktober 2025",show_detail,catat
+"saya minta catat, pembayaran utang ke supplier 1 juta 24 oktober 2025",show_detail,catat
+"tolong catat, pembayaran utang ke supplier 1 juta 24 oktober 2025",show_detail,catat
+"catat, pembayaran utang ke supplier 1 juta, 24 oktober 2025",show_detail,catat
+"catat, utang gaji bulan lalu 1 juta, 24 oktober 2025",show_detail,catat
+"catat, pembayaran utang 1 juta 24 oktober 2025",show_detail,catat
+"catat, pendapatan jasa 2 juta 24 oktober 2025",show_detail,catat
+lihat rincian pengeluaran listrik bulan oktober 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan september 2025,query_total,query_total
+berapa total pengeluaran aset saya,query_total,query_total
+Total aset saya berapa rupiah?,query,query
+lihat rincian aset saya tahun ini,query,show_detail
+lihat rincian gaji bulan oktober 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan september 2025,query_total,show_detail
+lihat rincian pengeluaran beli bbm tahun ini,query,show_detail
+lihat rincian pengeluaran beli makan siang tim tahun ini,show_detail,show_detail
+lihat rincian penjualan produk tahun ini,show_detail,show_detail
+"catat, naik ojek online 23 ribu 24 oktober 2025",show_detail,catat
+berapa total pengeluaran naik ojek online tahun ini,show_detail,show_detail
+"catat, mendapat bunga bank 2 juta 24 oktober 2025",show_detail,catat
+"catat, mendapat investasi saham 3 juta 24 oktober 2025",show_detail,catat
+"catat, pembayaran utang ke supplier 2 juta 25 oktober 2025",show_detail,show_detail
+lihat utang dagang tahun ini,show_detail,show_detail
+"catat, pendapatan jasa servis 1 juta 26 oktober 2025",show_detail,show_detail
+"catat, cicilan utang dagang 1 juta 26 oktober 2025",show_detail,show_detail
+"catat, tunggakan gaji staf 1 juta 26 oktober 2025",show_detail,show_detail
+"catat, penjualan produk 5 juta 26 oktober 2025",show_detail,show_detail
+lihat rincian penjualan produk bulan juli 2025,show_detail,show_detail
+lihat rincian tagihan listrik bulan september 2025,show_detail,show_detail
+lihat rincian naik ojek online bulan juli 2025,show_detail,show_detail
+Total aset saya berapa rupiah?,query,query
+berapa total aset saya tahun ini?,show_detail,show_detail
+lihat rincian aset saya bulan oktober 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik bulan september 2025,query_total,query_total
+tampilkan rincian pengeluaran listrik bulan september 2025,show_detail,show_detail
+tampilkan aset saya bulan oktober 2025,show_detail,show_detail
+tampilkan pengeluaran transportasi bulan oktober 2025,query,query
+tampilkan pengeluaran beli bbm bulan oktober 2025,show_detail,show_detail
+tampilkan rincian pengeluaran investasi saham tahun ini,show_detail,show_detail
+tampilkan rincian pendapatan jasa tahun ini,query_total,query_total
+berapa total sisa utang dagang tahun ini,query,query
+tampilkan rincian pendapatan deposito tahun ini,query_total,show_detail
+"catat, pendapatan jasa servis 3 juta 27 oktober 2025",show_detail,show_detail
+"catat, utang gaji bulan lalu 500 ribu 28 oktober 2025",show_detail,show_detail
+"catat, pelunasan utang ke supplier 600 ribu 28 oktober 2025",show_detail,catat
+"catat, melunasi utang ke supplier 600 ribu 28 oktober 2025",show_detail,catat
+"catat, membayar utang ke supplier 600 ribu 28 oktober 2025",show_detail,catat
+"catat, membayar utang bulan lalu 600 ribu 28 oktober 2025",show_detail,catat
+"CATAT, membayar utang bulan lalu 600 ribu 28 oktober 2025",show_detail,catat
+"catat, utang gaji bulan lalu 800 ribu 27 oktober 2025",show_detail,catat
+tunggakan gaji staf 950 ribu 28 oktober 2025,show_detail,catat
+cicilan utang dagang 950 ribu 28 oktober 2025,show_detail,catat
+"catat, cicilan utang dagang 950 ribu 28 oktober 2025",show_detail,catat
+setoran kas kecil 1 juta 28 oktober 2025,show_detail,catat
+bayar gaji karyawan 4 juta 31 oktober 2025,show_detail,catat
+"catat, bayar gaji karyawan 4 juta 31 oktober 2025",show_detail,catat
+Tampilkan rincian pengeluaran bayar listrik bulan Agustus 2025,show_detail,show_detail
+Tampilkan rincian pengeluaran bayar listrik bulan Agustus 2025,show_detail,show_detail
+beli makan siang tim 220 ribu 05 november 2025,show_detail,catat
+"catat, beli makan siang tim 220 ribu 05 november 2025",show_detail,catat
+"catat, beli makan siang tim 220 ribu 5 november 2025",show_detail,catat
+lihat rincian aset saya tahun ini,query,show_detail
+tampilkan rincian aset saya tahun ini,query_total,show_detail
+tampilkan rincian pengeluaran transportasi bulan oktober tahun 2025,query,show_detail
+lihat rincian pengeluaran makanan bulan oktober tahun 2025,show_detail,show_detail
+lihat rincian penjualan produk bulan oktober tahun 2025,show_detail,show_detail
+lihat rincian utang gaji tahun ini,show_detail,show_detail
+lihat rincian investasi tahun ini,show_detail,show_detail
+Berapa total pendapatan tahun ini?,show_detail,query_total
+berapa total pengeluaran untuk makan siang tim bulan oktober 2025,show_detail,query_total
+berapa total pendapatan jasa servis oktober 2025,query,query
+berapa total pendapatan jasa konsultasi bulan oktober 2025,query,query
+berapa total pengeluaran bayar listrik bulan oktober 2025,show_detail,query_total
+berapa total utang gaji tahun ini,show_detail,query_total
+tampilkan rincian pengeluaran listrik bulan oktober tahun 2025,show_detail,show_detail
+tampilkan rincian pendapatan tahun ini,query_total,query_total
+tampilkan rincian pendapatan penjualan produk bulan oktober 2025,show_detail,show_detail
+berapa total aset saya tahun ini,show_detail,show_detail
+berapa total investasi saham saya tahun in,show_detail,show_detail
+berapa total tunggakan gaji staf tahun ini,query_total,query_total
+lihat rincian aset saya tahun ini,show_detail,show_detail
+Total pengeluaran transportasi bulan September tahun 2025,query,query
+lihat dashboard grafik pengeluaran,show_detail,show_detail
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+berapa total pengeluaran listrik bulan ini?,query_total,query_total
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+Berapa total pengeluaran listrik bulan Oktober 2025?,query_total,query_total
+Berapa total hasil penjualan produk bulan Oktober 2025?,query,query
+lihat rincian penjualan produk tahun ini,show_detail,show_detail
+lihat rincian pengeluaran transportasi tahun ini,show_detail,show_detail
+Tampilkan rincian pengeluaran bayar listrik bulan Agustus 2025,show_detail,show_detail
+"catat, beli makan siang tim 15 ribu dan naik taksi 65 ribu",catat,catat
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query,query
+Tampilkan rincian pengeluaran bayar listrik bulan Agustus 2025,show_detail,show_detail
+"catat, tagihan listrik kantor 250 ribu 01 oktober 2025",show_detail,catat
+bayar gaji karyawan 2 juta 02 oktober 2025,show_detail,catat
+"catat, pembelian mesin produksi 3 juta 03 oktober 2025",show_detail,catat
+"catat, penjualan produk 1 juta 05 oktober 2025",show_detail,catat
+"catat, biaya taksi kantor 76 ribu 06 oktober 2025",show_detail,catat
+"catat, snack rapat 56 ribu 06 oktober 2025",show_detail,catat
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+"catat, penjualan produk 2 juta 06 oktober 2025",show_detail,catat
+Berapa total pengeluaran beli makan siang bulan Oktober 2025?,query_total,query_total
+berapa total pengeluaran membeli makan siang tim tahun ini?,query,query
+lihat rincian investasi saham tahun ini,show_detail,show_detail
+lihat rincian penjualan produk tahun ini,show_detail,show_detail
+"catat, penjualan produk 17/10/2025 2 juta",show_detail,catat
+"catat, penjualan produk 1 juta 24 oktober 2025",show_detail,catat
+"catat, penjualan produk C 2 jut 25 oktober 2025",show_detail,catat
+"catat, penjualan produk baru 2 juta 25 oktober 2025",show_detail,catat
+"catat, penjualan produk baru 3 juta 26 oktober 2025",show_detail,catat
+Tampilkan rincian pengeluaran bayar listrik bulan Agustus 2025,show_detail,show_detail
+lihat pengeluaran listrik bulan agustus 2025,show_detail,show_detail
+lihat rincian pengeluaran listrik tahun ini,show_detail,show_detail
+lihat rincian pengeluaran investasi saham tahun ini,show_detail,show_detail
+lihat rincian pengeluaran listrik tahun 2025,show_detail,show_detail
+Berapa total pendapatan tahun ini?,query_total,query_total
+lihat rincian pengeluaran makan siang tahun ini,show_detail,show_detail
+lihat rincian pengeluaran saham bulan November 2025,show_detail,show_detail
+berapa total pengeluaran transportasi bulan Oktober 2025?,query,query
+lihat rincian pendapatan saya tahun ini,query_total,query_total
+lihat rincian pengeluaran makan bulan november 2025,show_detail,show_detail
+berapa total pendapatan dari deposito?,query_total,query_total
+berapa total pendapatan dari hasil penjualan produk?,query_total,query_total
+berapa total pengeluaran untuk aset?,query,query
+berapa total pengeluaran transportasi?,query,query
+berapa total pengeluaran makan oktober 2025?,query_total,query_total
+"catat, naik ojek online 3 desember",show_detail,show_detail
+penjualan produk 2 jt,query_total,query_total
+bayar utang gaji bulan lalu,show_detail,show_detail
+bayar utang gaji ke supplier,show_detail,show_detail
+lihat rincian aset saya tahun ini,show_detail,show_detailberapa total pengeluaran listrik tahun ini?,query,query
+lihat rincian pengeluaran investasi saham bulan november 2025,show_detail,show_detail
+lihat rincian pengeluaran makan november 2025,show_detail,show_detail
+berapa total pengeluaran transportasi bulan november 2025,query,query
+berapa total pengeluaran transportasi bulan agustus 2025,query,query
+berapa total pengeluaran makan bulan september 2025,query_total,query_total
+berapa total pendapatan jasa bulan september 2025,query,query
+berapa total penjualan produk tahun ini,query_total,query_total
+"catat, tunggakan gaji staf 1 juta 8 desember 2025",show_detail,catat
+lihat rincian pengeluaran saham bulan oktober 2025,show_detail,show_detail
+"catat, pendapatan deposito",query_total,catat
+"catat, bayar gaji karyawan",show_detail,catat
+berapa total pengeluaran investasi saham bulan juli 2025,show_detail,query_total
+berapa total pengeluaran makan/minum bulan agustus 2025?,query_total,query_total
+bayar gaji karyawan,show_detail,catat

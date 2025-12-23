@@ -1,0 +1,101 @@
+Tanggal,Periode,Deskripsi,Debit,Kredit,Jenis_Akun,Sub_Kategori
+2025-07-01,2025-07,Bayar listrik PLN,122969,0,Beban,Listrik
+2025-07-01,2025-07,Utang gaji bulan lalu,0,756091,Kewajiban,Utang Gaji
+2025-07-01,2025-07,Utang gaji bulan lalu,0,794382,Kewajiban,Utang Gaji
+2025-07-02,2025-07,Pendapatan jasa servis,0,1356862,Pendapatan,Jasa
+2025-07-02,2025-07,Utang gaji bulan lalu,0,597128,Kewajiban,Utang Gaji
+2025-07-03,2025-07,Naik ojek online,149822,0,Beban,Transportasi
+2025-07-04,2025-07,Ngopi bareng klien,248393,0,Beban,Makan/Minum
+2025-07-04,2025-07,Tambahan kas toko,2322855,0,Aset,Kas
+2025-07-08,2025-07,Beli makan siang tim,103859,0,Beban,Makan/Minum
+2025-07-09,2025-07,Tambahan kas toko,2024254,0,Aset,Kas
+2025-07-10,2025-07,Naik ojek online,178030,0,Beban,Transportasi
+2025-07-11,2025-07,Setoran kas kecil,1518296,0,Aset,Kas
+2025-07-11,2025-07,Ngopi bareng klien,171227,0,Beban,Makan/Minum
+2025-07-12,2025-07,Pendapatan deposito,0,963774,Pendapatan,Bunga Bank
+2025-07-12,2025-07,Mendapat bunga bank,0,1523746,Pendapatan,Bunga Bank
+2025-07-13,2025-07,Investasi saham Telkom,1235328,0,Aset,Saham
+2025-07-14,2025-07,Tunggakan gaji staf,0,894482,Kewajiban,Utang Gaji
+2025-07-14,2025-07,Bayar gaji karyawan,1563514,0,Beban,Gaji
+2025-07-15,2025-07,Cicilan utang dagang,0,556809,Kewajiban,Utang Dagang
+2025-07-15,2025-07,Beli BBM,260708,0,Beban,Transportasi
+2025-07-17,2025-07,Setoran kas kecil,1365655,0,Aset,Kas
+2025-07-17,2025-07,Pembelian lahan baru,2414296,0,Aset,Tanah
+2025-07-18,2025-07,Pendapatan jasa servis,0,820593,Pendapatan,Jasa
+2025-07-19,2025-07,Pembelian mesin produksi,1009038,0,Aset,Peralatan
+2025-07-20,2025-07,Tunggakan gaji staf,0,982831,Kewajiban,Utang Gaji
+2025-07-21,2025-07,Pendapatan jasa servis,0,1588855,Pendapatan,Jasa
+2025-07-22,2025-07,Mendapat bunga bank,0,1213099,Pendapatan,Bunga Bank
+2025-07-22,2025-07,Bayar listrik PLN,182726,0,Beban,Listrik
+2025-07-24,2025-07,Pembelian lahan baru,2494726,0,Aset,Tanah
+2025-07-28,2025-07,Utang gaji bulan lalu,0,909299,Kewajiban,Utang Gaji
+2025-07-28,2025-07,Beli BBM,103157,0,Beban,Transportasi
+2025-07-30,2025-07,Pembelian tanah di Surabaya,1852215,0,Aset,Tanah
+2025-08-01,2025-08,Cicilan utang dagang,0,841673,Kewajiban,Utang Dagang
+2025-08-01,2025-08,Penjualan produk A,0,1603555,Pendapatan,Penjualan
+2025-08-01,2025-08,Penjualan produk B,0,1898419,Pendapatan,Penjualan
+2025-08-02,2025-08,Pendapatan deposito,0,909155,Pendapatan,Bunga Bank
+2025-08-03,2025-08,Pembelian tanah di Surabaya,2579882,0,Aset,Tanah
+2025-08-03,2025-08,Mendapat bunga bank,0,841228,Pendapatan,Bunga Bank
+2025-08-04,2025-08,Beli BBM,133629,0,Beban,Transportasi
+2025-08-05,2025-08,Naik ojek online,233312,0,Beban,Transportasi
+2025-08-05,2025-08,Penjualan produk A,0,1010889,Pendapatan,Penjualan
+2025-08-07,2025-08,Beli makan siang tim,165547,0,Beban,Makan/Minum
+2025-08-08,2025-08,Pembayaran utang ke supplier,0,557637,Kewajiban,Utang Dagang
+2025-08-08,2025-08,Snack rapat,224722,0,Beban,Makan/Minum
+2025-08-08,2025-08,Pembelian lahan baru,547984,0,Aset,Tanah
+2025-08-09,2025-08,Penjualan produk B,0,1605038,Pendapatan,Penjualan
+2025-08-10,2025-08,Pembelian lahan baru,562856,0,Aset,Tanah
+2025-08-10,2025-08,Mendapat bunga bank,0,1830599,Pendapatan,Bunga Bank
+2025-08-10,2025-08,Pembelian komputer,1945547,0,Aset,Peralatan
+2025-08-10,2025-08,Bayar gaji karyawan,1217085,0,Beban,Gaji
+2025-08-11,2025-08,Cicilan utang dagang,0,580578,Kewajiban,Utang Dagang
+2025-08-12,2025-08,Tambahan kas toko,1592741,0,Aset,Kas
+2025-08-16,2025-08,Tunggakan gaji staf,0,731336,Kewajiban,Utang Gaji
+2025-08-16,2025-08,Bayar listrik PLN,144283,0,Beban,Listrik
+2025-08-16,2025-08,Pendapatan jasa konsultasi,0,1542886,Pendapatan,Jasa
+2025-08-20,2025-08,Beli makan siang tim,112777,0,Beban,Makan/Minum
+2025-08-22,2025-08,Pendapatan jasa konsultasi,0,1949617,Pendapatan,Jasa
+2025-08-23,2025-08,Tunggakan gaji staf,0,582867,Kewajiban,Utang Gaji
+2025-08-23,2025-08,Snack rapat,255152,0,Beban,Makan/Minum
+2025-08-24,2025-08,Beli makan siang tim,144987,0,Beban,Makan/Minum
+2025-08-25,2025-08,Penjualan produk B,0,1658622,Pendapatan,Penjualan
+2025-08-25,2025-08,Pembayaran utang ke supplier,0,935827,Kewajiban,Utang Dagang
+2025-08-25,2025-08,Investasi saham Telkom,556403,0,Aset,Saham
+2025-08-26,2025-08,Tagihan listrik kantor,175315,0,Beban,Listrik
+2025-08-26,2025-08,Biaya taksi kantor,228335,0,Beban,Transportasi
+2025-08-26,2025-08,Cicilan utang dagang,0,873030,Kewajiban,Utang Dagang
+2025-08-27,2025-08,Pembelian mesin produksi,2614478,0,Aset,Peralatan
+2025-08-29,2025-08,Tunggakan gaji staf,0,506460,Kewajiban,Utang Gaji
+2025-08-29,2025-08,Penjualan produk A,0,1595446,Pendapatan,Penjualan
+2025-08-30,2025-08,Tunjangan staf,1042111,0,Beban,Gaji
+2025-09-02,2025-09,Cicilan utang dagang,0,928219,Kewajiban,Utang Dagang
+2025-09-02,2025-09,Pendapatan jasa servis,0,1226079,Pendapatan,Jasa
+2025-09-03,2025-09,Tunggakan gaji staf,0,616190,Kewajiban,Utang Gaji
+2025-09-04,2025-09,Pembayaran utang ke supplier,0,895528,Kewajiban,Utang Dagang
+2025-09-04,2025-09,Ngopi bareng klien,117718,0,Beban,Makan/Minum
+2025-09-04,2025-09,Ngopi bareng klien,191767,0,Beban,Makan/Minum
+2025-09-05,2025-09,Tagihan listrik kantor,122760,0,Beban,Listrik
+2025-09-06,2025-09,Tagihan listrik kantor,264321,0,Beban,Listrik
+2025-09-06,2025-09,Utang gaji bulan lalu,0,998045,Kewajiban,Utang Gaji
+2025-09-07,2025-09,Bayar listrik PLN,241098,0,Beban,Listrik
+2025-09-08,2025-09,Tambahan kas toko,2833146,0,Aset,Kas
+2025-09-09,2025-09,Penjualan produk B,0,1214968,Pendapatan,Penjualan
+2025-09-11,2025-09,Tunggakan gaji staf,0,956472,Kewajiban,Utang Gaji
+2025-09-12,2025-09,Pembelian mesin produksi,2616609,0,Aset,Peralatan
+2025-09-14,2025-09,Beli makan siang tim,174586,0,Beban,Makan/Minum
+2025-09-14,2025-09,Bayar gaji karyawan,1329366,0,Beban,Gaji
+2025-09-15,2025-09,Tunjangan staf,1427580,0,Beban,Gaji
+2025-09-17,2025-09,Tunjangan staf,1574299,0,Beban,Gaji
+2025-09-17,2025-09,Pendapatan jasa servis,0,1374279,Pendapatan,Jasa
+2025-09-18,2025-09,Pembayaran utang ke supplier,0,827820,Kewajiban,Utang Dagang
+2025-09-20,2025-09,Tambahan kas toko,853070,0,Aset,Kas
+2025-09-22,2025-09,Tagihan listrik kantor,219626,0,Beban,Listrik
+2025-09-24,2025-09,Pembelian mesin produksi,1714028,0,Aset,Peralatan
+2025-09-25,2025-09,Bayar gaji karyawan,1436157,0,Beban,Gaji
+2025-09-25,2025-09,Mendapat bunga bank,0,1892636,Pendapatan,Bunga Bank
+2025-09-27,2025-09,Ngopi bareng klien,168556,0,Beban,Makan/Minum
+2025-09-28,2025-09,Bayar gaji karyawan,1861904,0,Beban,Gaji
+2025-09-30,2025-09,Penjualan produk B,0,1862813,Pendapatan,Penjualan
+2025-09-30,2025-09,Pendapatan jasa konsultasi,0,1463393,Pendapatan,Jasa
+2025-09-30,2025-09,Penjualan produk B,0,1952744,Pendapatan,Penjualan

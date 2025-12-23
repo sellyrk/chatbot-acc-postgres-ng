@@ -1,0 +1,12 @@
+keyword;jenis_akun;sub_kategori;sinonim
+gaji;Beban;Gaji;gajian, honor, upah, salary, bayaran
+listrik;Beban;Listrik;pln, tagihan listrik, bayar pln, token
+transport;Beban;Transportasi;ojek, taksi, gojek, grab, angkot, bbm, bensin
+makan;Beban;Makan/Minum;makanan, minum, kuliner, jajan, kopi, ngopi, snack
+laptop;Aset;Peralatan;leptop, komputer, pc, notebook, macbook
+meja;Aset;Peralatan;kursi, lemari, rak, perabot, furniture
+tanah;Aset;Tanah;lahan, kavling, properti, aset tetap
+utang;Kewajiban;Utang Dagang;hutang, tanggungan, tunggakan, kewajiban
+jual;Pendapatan;Penjualan;menjual, penjualan, hasil jual, pemasukan
+bunga bank;Pendapatan;Bunga Bank;bunga, bunga tabungan, bunga deposito
+investasi;Aset;Saham;saham, reksadana, obligasi

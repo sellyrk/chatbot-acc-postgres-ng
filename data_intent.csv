@@ -1,0 +1,113 @@
+text,intent
+"tolong catat belanja di indomaret 50 ribu",catat
+"saya bayar listrik 200 ribu hari ini",catat
+"saya bayar wifi 150 ribu hari ini",catat
+"hari ini saya membeli makan 20 ribu",catat
+"saya melunasi sewa ruko 2 juta hari ini.",catat
+"saya mendapat bonus dari atasan 300 ribu.",catat
+"saya membayar iuran bpjs hari ini",catat
+"saya mendapat pendapatan jasa dari klien sebesar 2 juta",catat
+"saya membeli alat tulis kantor seharga 245 ribu.",catat
+"catat pembelian bensin 100 ribu untuk motor",catat
+"saya beli pulsa 25 ribu barusan",catat
+"tambah catatan, bayar parkir 5 ribu",catat
+"kemarin beli makan malam 30 ribu",catat
+"masukkan pengeluaran untuk ongkir 12 ribu",catat
+"bayar langganan spotify 54 ribu",catat
+"saya beli token listrik 100 ribu",catat
+"tadi pagi beli sarapan 15 ribu",catat
+"saya transfer ke teman 150 ribu",catat
+"aku baru bayar pajak motor 300 ribu",catat
+"terima gaji bulan ini sebesar 5 juta",catat
+"dapat cashback dari ovo 10 ribu",catat
+"beli minuman di alfamart 8 ribu",catat
+"bayar cicilan motor 1 juta",catat
+"catat pembelian makanan kucing 40 ribu",catat
+"saya beli peralatan dapur 200 ribu",catat
+"bayar air PDAM 75 ribu",catat
+"bayar utang ke Andi 250 ribu",catat
+"top up e-money 100 ribu",catat
+"bayar biaya sekolah anak 500 ribu",catat
+"beli baju di online shop 180 ribu",catat
+"lihat semua transaksi hari ini",query
+"tampilkan saldo terakhir",query
+"berapa total pengeluaran untuk beban?",query
+"tolong tunjukkan daftar aset yang saya beli",query
+"tunjukkan tagihan yang dibayar hari ini",query
+"lihat semua transaksi kemarin",query
+"ringkas pengeluaran saya minggu lalu?",query
+"berapa total pengeluaran untuk utang?",query
+"apa saja utang yang sudah dilunasi?",query
+"berapa total diskon yang saya dapat?",query
+"berapa total uang yang saya gunakan untuk membeli saham?",query
+"berapa total pengeluaran listrik bulan ini",query
+"berapa total aset tahun 2025",query
+"berapa total pengeluaran bulan ini?",query
+"berapa total pemasukan minggu ini?",query
+"berapa saldo saya sekarang?",query
+"berapa total pengeluaran transportasi?",query
+"berapa banyak transaksi hari ini?",query
+"berapa pengeluaran untuk wifi minggu lalu?",query
+"berapa total uang keluar minggu ini?",query
+"berapa total pemasukan dari klien bulan ini?",query
+"berapa total uang yang saya habiskan tahun ini?",query
+"berapa sisa saldo kas saat ini?",query
+"berapa total pengeluaran pribadi bulan Oktober?",query
+"berapa pengeluaran makan minggu ini?",query
+"berapa jumlah transaksi beban hari ini?",query
+"berapa pendapatan dari bonus bulan ini?",query
+"berapa total pemasukan keseluruhan tahun ini?",query
+"berapa rata-rata pengeluaran per hari bulan ini?",query
+"berapa total tagihan yang sudah dibayar minggu ini?",query
+"tunjukkan aset yang saya beli tahun ini",show_detail
+"lihat transaksi bulan ini",show_detail
+"apa saja pengeluaran untuk listrik",show_detail
+"daftar pengeluaran hari ini",show_detail
+"tampilkan detail pengeluaran listrik bulan ini",show_detail
+"lihat rincian transaksi listrik",show_detail
+"tunjukkan semua transaksi listrik selama bulan lalu",show_detail
+"perlihatkan daftar pembelian aset tahun ini",show_detail
+"tampilkan aset saya tahun 2025",show_detail
+"tampilkan beban saya tahun 2025", show_detail
+"tampilkan utang saya tahun 2025", show_detail
+"tampilkan pendapatan saya tahun 2025", show_detail
+"lihat detail tagihan telkom hari ini",show_detail
+"tunjukkan pengeluaran makan selama minggu lalu",show_detail
+"tampilkan semua transaksi kategori 'makan'",show_detail
+"lihat transaksi transportasi bulan Oktober",show_detail
+"tampilkan riwayat pembayaran sewa",show_detail
+"lihat detail pemasukan dari klien",show_detail
+"tunjukkan daftar pengeluaran harian saya",show_detail
+"lihat transaksi yang berkaitan dengan utang",show_detail
+"tampilkan semua transaksi yang dilabeli 'investasi'",show_detail
+"lihat detail transaksi kemarin",show_detail
+"tunjukkan pengeluaran BPJS tahun ini",show_detail
+"lihat daftar tagihan yang belum dibayar",show_detail
+"tampilkan transaksi penjualan aset",show_detail
+"lihat rincian top-up dompet digital",show_detail
+"tunjukkan transaksi kartu kredit bulan ini",show_detail
+"tampilkan semua transaksi untuk kategori beban",show_detail
+"lihat detail pengeluaran listrik minggu ini",show_detail
+"tunjukkan semua pembelian alat tulis kantor",show_detail
+"lihat daftar pengeluaran selama 1 bulan terakhir",show_detail
+"tampilkan transaksi antara 2025-09-01 dan 2025-09-30",show_detail
+"lihat transaksi untuk 'wifi' bulan ini",show_detail
+"tunjukkan detail pemasukan gaji tahun lalu",show_detail
+"lihat daftar transaksi hari ini per kategori",show_detail
+"tampilkan sisa utang yang ada",show_detail
+"lihat transaksi aset yang dibeli tahun 2025",show_detail
+"berapa total pengeluaran listrik bulan ini",query_total
+"berapa total aset tahun 2025",query_total
+"berapa total pengeluaran bulan ini",query_total
+"berapa total pemasukan minggu ini",query_total
+"berapa saldo akhir bulan lalu",query_total
+"berapa jumlah tagihan yang sudah dibayar",query_total
+"berapa total keuntungan penjualan aset",query_total
+"berapa total biaya operasional tahun ini",query_total
+"berapa pengeluaran untuk makan minggu ini",query_total
+"berapa total pendapatan dari klien bulan ini",query_total
+"berapa sisa utang saya saat ini",query_total
+"berapa total pajak yang saya bayarkan tahun ini",query_total
+"berapa total belanja di indomaret bulan ini",query_total
+"berapa pengeluaran transportasi hari ini",query_total
+"berapa total pengeluaran beban bulan lalu",query_total

@@ -1,0 +1,23 @@
+# === Core Dependencies ===
+pandas
+numpy
+gradio
+huggingface_hub
+sentence-transformers
+faiss-cpu
+qdrant-client
+psycopg2-binary
+python-dotenv
+tqdm
+
+# === Optional / Utility ===
+PyMuPDF           # For any PDF handling (if still used)
+requests          # For API calls (used by huggingface/qdrant sync)
+datetime
+regex
+typing
+decimal
+
+# === Visualization / Debugging (optional) ===
+matplotlib
+tabulate
