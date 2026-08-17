@@ -29,36 +29,19 @@ Dalam sistem ini, ada beberapa komponen yang digunakan yaitu:
 ```
 <img width="4668" height="2848" alt="image" src="https://github.com/user-attachments/assets/6cb91be0-d4c4-4465-84ba-acb0891db501" />
 
-┌─────────────────────────────┐
-│   User Query (Natural Text) │
-└──────────────┬──────────────┘
-│
+User Query (Natural Text) 
 ▼
 
-┌─────────────────────────────┐
-│ Intent Detection (Qdrant)   │ ← from `train_intent_embeddings.py`
-│ + Semantic Lookup (Kamus)   │ ← from `kamus_semantik.csv`
-└──────────────┬──────────────┘
-│
+Intent Detection (Qdrant)  + Semantic Lookup (Kamus)
 ▼
 
-┌─────────────────────────────┐
-│ Pipeline Controller          │ ← `pipeline_improved.py`
-│ Handles: query / catat / show_detail / query_total │
-└──────────────┬──────────────┘
-│
+Pipeline Controller | Handles: query / catat / show_detail / query_total
 ▼
 
-┌─────────────────────────────┐
-│ PostgreSQL Database          │ ← via `test_postgre.py`
-│ Stores all transactions      │
-└──────────────┬──────────────┘
-│
+PostgreSQL Database  (Stores all transactions)
 ▼
 
-┌─────────────────────────────┐
-│ Feedback & Learning Loop     │ ← `feedback_log.csv`
-└─────────────────────────────┘
+Feedback & Learning Loop 
 
 ```
 
@@ -130,6 +113,7 @@ python train_intent_embeddings.py
 ```
 
 ---
+
 ## 💡 Contoh interaksi antara bot dan user
 
 | User Input                                                 | Bot Response                                                   |
@@ -140,6 +124,7 @@ python train_intent_embeddings.py
 | `catat, pendapatan jasa konsultasi 2 juta 31 Oktober 2025` | ✅ Transaksi disimpan (Pendapatan → Penjualan): Jasa konsultasi |
 
 ---
+
 ## 🔁 Feedback learning loop
 
 Setiap interaksi atau prompt user akan disimpan ke dalam **`feedback_log.csv`**, dimana ini meliputi:
