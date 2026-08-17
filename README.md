@@ -27,6 +27,7 @@ Dalam sistem ini, ada beberapa komponen yang digunakan yaitu:
 ## 🧠 Diagram Alur Proyek
 
 ```
+<img width="4668" height="2848" alt="image" src="https://github.com/user-attachments/assets/6cb91be0-d4c4-4465-84ba-acb0891db501" />
 
 ┌─────────────────────────────┐
 │   User Query (Natural Text) │
